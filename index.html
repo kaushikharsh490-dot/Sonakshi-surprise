@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffcf36">
+<title>Sonakshi's Little Shinchan World 💗</title>
+<style>
+:root{--yellow:#ffd43b;--red:#ef4444;--blue:#55b8e8;--pink:#ff8fab;--cream:#fff9e8;--ink:#382c2c;--green:#86c98b}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--yellow);background-image:radial-gradient(#fff7 1.5px,transparent 1.5px);background-size:18px 18px}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(720px,92%);margin:auto;padding:22px 0 50px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.brand{font-weight:950;letter-spacing:.3px;background:var(--red);color:white;border:3px solid var(--ink);padding:8px 12px;border-radius:14px;box-shadow:3px 3px 0 var(--ink);transform:rotate(-2deg)}
+.tag{font-size:12px;font-weight:800;background:white;border:2px solid var(--ink);padding:7px 10px;border-radius:999px}
+.hero,.panel{background:var(--cream);border:3px solid var(--ink);border-radius:24px;box-shadow:6px 7px 0 var(--ink);padding:24px;margin:16px 0}
+.hero{text-align:center;position:relative;overflow:hidden}
+.sun{position:absolute;width:95px;height:95px;border-radius:50%;background:var(--yellow);right:-22px;top:-25px;border:3px solid var(--ink)}
+.kicker{display:inline-block;background:var(--blue);border:2px solid var(--ink);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:900;transform:rotate(-2deg)}
+h1{font-size:clamp(34px,8vw,56px);line-height:1.02;margin:18px 0 10px;font-weight:1000;letter-spacing:-1.8px}
+h1 span{color:var(--red);text-shadow:2px 2px 0 var(--yellow)}
+.sub{font-size:16px;line-height:1.6;max-width:480px;margin:0 auto 18px}
+.cartoon{width:142px;height:142px;margin:10px auto 16px;position:relative}
+.face{position:absolute;inset:15px 12px 8px;background:#ffd1a6;border:4px solid var(--ink);border-radius:48% 48% 45% 45%;z-index:2}
+.hair{position:absolute;z-index:3;top:4px;left:19px;width:104px;height:48px;background:#242020;border:4px solid var(--ink);border-radius:55% 55% 20% 20%;clip-path:polygon(0 0,100% 0,100% 85%,82% 67%,68% 100%,53% 70%,37% 100%,22% 68%,0 88%)}
+.eye{position:absolute;top:52px;width:9px;height:15px;background:var(--ink);border-radius:50%}
+.eye.left{left:43px}.eye.right{right:43px}
+.cheek{position:absolute;top:76px;width:21px;height:11px;background:#ff8b91;border-radius:50%;opacity:.85}
+.cheek.left{left:20px}.cheek.right{right:20px}
+.mouth{position:absolute;left:50%;top:76px;width:25px;height:14px;border-bottom:4px solid var(--ink);border-radius:50%;transform:translateX(-50%)}
+.shirt{position:absolute;z-index:1;bottom:-2px;left:22px;width:98px;height:48px;background:var(--red);border:4px solid var(--ink);border-radius:45px 45px 12px 12px}
+.btn{border:3px solid var(--ink);border-radius:14px;padding:12px 18px;font-weight:950;box-shadow:3px 4px 0 var(--ink);transition:.12s;display:inline-block}
+.btn:active{transform:translate(2px,3px);box-shadow:1px 1px 0 var(--ink)}
+.primary{background:var(--red);color:white}.yellow{background:var(--yellow);color:var(--ink)}.blue{background:var(--blue);color:var(--ink)}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:16px}
+.panel h2{font-size:24px;margin:0 0 12px}
+.letter{background:white;border:2px dashed var(--pink);border-radius:16px;padding:17px;line-height:1.75;white-space:pre-line}
+.hidden{display:none!important}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.reason{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:13px 10px;font-weight:800;min-height:68px;box-shadow:2px 3px 0 var(--ink)}
+.reason:active{transform:scale(.97)}
+.secret{background:#fff0f3;border:3px dashed var(--red);border-radius:18px;padding:20px;text-align:center}
+.secret h2{color:var(--red);font-size:30px}
+.footer{text-align:center;font-size:13px;font-weight:800;padding:18px}
+.float{position:fixed;pointer-events:none;bottom:-30px;animation:rise 6s linear forwards;font-size:22px;z-index:10}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:420px){.hero,.panel{padding:19px}.grid{gap:8px}.reason{font-size:14px}.tag{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar"><div class="brand">SONAKSHI LAND 🎀</div><div class="tag">100% made with love</div></div>
+  <section class="hero">
+    <div class="sun"></div>
+    <span class="kicker">A tiny cartoon world, just for you</span>
+    <div class="cartoon" aria-label="Cute cartoon face">
+      <div class="shirt"></div><div class="face"></div><div class="hair"></div>
+      <i class="eye left"></i><i class="eye right"></i><i class="cheek left"></i><i class="cheek right"></i><i class="mouth"></i>
+    </div>
+    <h1>Hey <span>Sonakshi!</span></h1>
+    <p class="sub">Welcome to your own little cartoon universe. Thodi si cuteness, thodi si pagalpan, aur bohot saara pyaar. 💗</p>
+    <button class="btn primary" onclick="document.getElementById('letterPanel').classList.toggle('hidden')">Open your love letter 💌</button>
+  </section>
+
+  <section id="letterPanel" class="panel hidden">
+    <h2>Dear Sonakshi, 💗</h2>
+    <div class="letter">Tum meri life ka woh happy corner ho jahan aake sab kuch thoda better lagne lagta hai. Tumhari smile, tumhari baatein, aur tumhara care karna... sab mere liye special hai.
+
+Main chahta hoon ki tum hamesha khush raho, haste raho, aur kabhi ye na bhoolo ki tum kisi ke liye kitni precious ho.
+
+This little website is just a tiny reminder: you are loved, more than words can explain. ❤️</div>
+  </section>
+
+  <section class="panel">
+    <h2>Reasons why you're my favourite 🌼</h2>
+    <p>Tap each little card. Ek ek karke dil ki baat khulegi!</p>
+    <div class="grid" id="reasons">
+      <button class="reason" onclick="reveal(this,'Your smile fixes my worst days. 🥹')">1. Your smile 💛</button>
+      <button class="reason" onclick="reveal(this,'You make even ordinary conversations feel special. 💬')">2. Your talks 🎀</button>
+      <button class="reason" onclick="reveal(this,'You care in the smallest, sweetest ways. 🫶')">3. Your care 🌷</button>
+      <button class="reason" onclick="reveal(this,'You are my favourite notification. 📱')">4. Your messages 💌</button>
+      <button class="reason" onclick="reveal(this,'You make me want to become a better person. ✨')">5. Your presence 🌟</button>
+      <button class="reason" onclick="reveal(this,'Because being you is already enough. ❤️')">6. Just YOU 🧸</button>
+    </div>
+  </section>
+
+  <section class="panel" style="text-align:center">
+    <h2>Emergency happiness button 🚨</h2>
+    <p>For whenever you need a smile or a virtual hug.</p>
+    <div class="actions">
+      <button class="btn yellow" onclick="hug()">Send a big hug 🫂</button>
+      <button class="btn blue" onclick="sprinkle()">Make it rain hearts 💗</button>
+    </div>
+    <p id="hugText" style="font-weight:900;margin-top:16px"></p>
+  </section>
+
+  <section class="panel secret">
+    <h2>One last little surprise… 🔐</h2>
+    <p>Ready for the most important message?</p>
+    <button class="btn primary" onclick="document.getElementById('finalMessage').classList.toggle('hidden');sprinkle()">Unlock my heart 💝</button>
+    <div id="finalMessage" class="hidden">
+      <h2 style="margin-top:20px">I love you the mosttttttestt 💍💋</h2>
+      <p>Forever my favourite person, Sonakshi. ❤️</p>
+    </div>
+  </section>
+  <div class="footer">Made with a full heart, a little cartoon energy & endless love. ❤️</div>
+</div>
+<script>
+function reveal(btn,msg){btn.textContent=msg;btn.style.background='#fff0f3'}
+function hug(){document.getElementById('hugText').textContent='A tighttt virtual hug, just for you, Sonakshi! 🫂💗';sprinkle()}
+function sprinkle(){for(let i=0;i<18;i++){let e=document.createElement('div');e.className='float';e.textContent=['💗','❤️','🌼','✨','🎀'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(4+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7500)}}
+</script>
+</body>
+</html>
